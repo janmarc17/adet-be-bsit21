@@ -12,6 +12,8 @@
   },
   "devDependencies": {
     "@types/node": "^20.11.17",
+    "dotenv": "^17.3.1",
+    "mysql2": "^3.19.1",
     "tsx": "^4.7.1",
     "typescript": "^5.8.3"
   }
